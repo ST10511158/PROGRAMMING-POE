@@ -44,7 +44,7 @@ public class Login {
     }
     // check cellphone number method
     public boolean checkCellPhoneNumber(){
-        if(userPhoneNumber.matches("\\+27\\d{9}")){ // regex reffrence source : https://www.baeldung.com/java-regex-validate-phone-numbers
+        if(userPhoneNumber.matches("\\+27\\d{9}")){//regex reffrence source : https://www.baeldung.com/java-regex-validate-phone-numbers
             return true;
         }else{
             return false;
@@ -58,7 +58,7 @@ public class Login {
                     + " than five characters in length.";
     }else if(checkPasswordComplexity() == false){
             return "Password is not correctly formatted,please ensure"
-                    + " that the password contains at lease eight characters, a "
+                    + " that the password contains at least eight characters, a "
                     + " capital letter, a number, and a special character.";
     }else if(checkCellPhoneNumber() == false){
         return "Cell phone number incorrectly formatted or does not contain "
