@@ -87,3 +87,11 @@ public class Login {
     
 
 }
+/*
+Refferance list
+Baeldung (n.d.) Java Regex to Validate Phone Numbers. Available at: https://www.baeldung.com/java-regex-validate-phone-numbers
+ (Accessed: 1 April 2026).
+
+Kumar, R. (n.d.) Build Chat Application in Java. Medium. Available at: https://medium.com/@ravikumar7518989121/build-chat-application-in-java-f8f32c279754
+ (Accessed: 11 April 2026).
+*/
