@@ -56,4 +56,4 @@ The system checks:
 
 ---
 
-## 📌 Example Output
+
